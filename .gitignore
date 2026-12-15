@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+certificates/
+
+# secrets
+.env
+.env.local
+
+# your library (back this folder up, but keep it out of git)
+data/
+.next-test/
